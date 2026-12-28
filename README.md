@@ -25,3 +25,5 @@ Herramienta para revisar y aplicar perfiles de configuración en Windows 11 y LT
 - **Soporte IT y hardware** · Técnico freelance (2021–2024) y soporte N1/N2 en CryptoCars (2021–2022).
 - **Análisis de datos** · En grenheir.io (2021–2022) trabajé con SQL, Python, pandas y Google Analytics 4 para elaborar paneles de indicadores.
 - **Administración y Finanzas** · Grado Superior en curso en iLERNA desde 2025.
+
+**IA aplicada:** utilizo Claude, Codex y Gemini Antigravity, con orquestación de agentes, para automatizar tareas de soporte, crear scripts y elaborar documentación, validando siempre los resultados antes de aplicarlos. Aplico este flujo sobre infraestructura OCI con Linux, Docker y Tailscale.
